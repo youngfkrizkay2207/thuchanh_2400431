@@ -1,4 +1,4 @@
-# SysReport - Cong cu bao cao he thong Linux
+# SysReport - Cong cu bao cao tai nguyen he thong Linux
 
 ## Gioi thieu du an
 `sysreport.sh` la shell script thu thap nhanh thong tin he thong Linux (thoi gian, hostname, kernel, so tien trinh, RAM, o dia `/`, top 5 tien trinh ton bo nho, nguoi dung co UID >= 1000) va kiem tra nguong dung luong o dia.
