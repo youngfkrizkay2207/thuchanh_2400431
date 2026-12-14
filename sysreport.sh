@@ -37,7 +37,7 @@ check_root_disk_usage() {
     used_pct=$(df -P / | awk 'NR==2 {gsub(/%/,"",$5); print $5}')
 
     for mp in "/"; do
-        if [ "$used_pct" -gt 5 ]; then
+        if [ "$used_pct" -gt 80 ]; then
             echo "CẢNH BÁO: Ổ đĩa sắp đầy (${used_pct}%)"
         else
             echo "Ổ đĩa ổn định (${used_pct}%)"
