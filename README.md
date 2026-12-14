@@ -8,3 +8,4 @@
 2. Cap quyen thuc thi cho script:
    ```bash
    chmod +x sysreport.sh
+- Ghi chu: co the mo rong them muc kiem tra nhiet do CPU trong cac ban cap nhat tiep theo.
